@@ -1,4 +1,4 @@
-mkdir -p docker-data
+mkdir docker-data
 
 docker stop ofh-cdts || true
 
